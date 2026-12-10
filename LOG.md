@@ -14,3 +14,4 @@
 | 2026-12-10 | 第10問 小さなツール「買い物メモ」(input・while・リスト・for) | 空のリスト [] に append で足していく。何も入れずに Enter は "" になる |
 | 2026-12-10 | 第11問 数当てゲーム(random・elif・回数を数える) | import random で randint(1, 10)。range と違って 10 も含む。3つに分けるなら if・elif・else |
 | 2026-12-10 | 第12問 数当てゲームを強くする(try / except) | エラーが起きそうな行を try に入れ、except ValueError で受け止める。continue でくり返しの最初に戻る |
+| 2026-12-10 | 第13問 辞書 prices で果物の値段を調べる | 辞書は {名前: 値} で、prices[名前] で取り出す。無い名前は KeyError になるので except で受け止めた |
