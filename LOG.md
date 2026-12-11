@@ -19,3 +19,4 @@
 | 2026-12-10 | 第15問 レシートを receipt.txt に保存 | with open(..., "w", encoding="utf-8") as f: と f.write() で書く。見えない半角スペースも1文字 |
 | 2026-12-11 | 第16問 receipt.txt を読み込んで表示 | "r" で開いて for line in f。各行の改行と print の改行が重なるので line.strip() で取る。無いときは FileNotFoundError |
 | 2026-12-11 | 第17問 書き足していくメモ帳(memo.txt) | "a" で開くと前の中身を消さずに後ろへ書き足せる。f.write() は改行を付けないので +"\n" が要る。入力待ちのまま ▶ を押すと実行の命令が入力として入ってしまう |
+| 2026-12-11 | 第18問 小さなツール「メニュー付きToDoリスト」(def・while・ファイル) | input() は文字なので int() で数字に。except ValueError は文字のときだけ受け止めるので、5 のような範囲外の数字は else で受け止める |
