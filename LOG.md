@@ -17,3 +17,4 @@
 | 2026-12-10 | 第13問 辞書 prices で果物の値段を調べる | 辞書は {名前: 値} で、prices[名前] で取り出す。無い名前は KeyError になるので except で受け止めた |
 | 2026-12-10 | 第14問 小さなツール「お会計」(辞書・while・合計) | if name in prices: で辞書に入っているかを調べられる。これまでの部品の組み合わせでツールが作れる |
 | 2026-12-10 | 第15問 レシートを receipt.txt に保存 | with open(..., "w", encoding="utf-8") as f: と f.write() で書く。見えない半角スペースも1文字 |
+| 2026-12-11 | 第16問 receipt.txt を読み込んで表示 | "r" で開いて for line in f。各行の改行と print の改行が重なるので line.strip() で取る。無いときは FileNotFoundError |
